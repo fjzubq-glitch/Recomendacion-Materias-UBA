@@ -9501,6 +9501,10 @@
         "text": "No recomendable, mala llegada a estudiantes."
       },
       {
+        "source": "La Cámpora",
+        "text": "Toman lista pocas clases, las clases suelen ser muy cortas, el material no es tan claro para estudiar, pero los exámenes son en forms. Aprueba casi todos."
+      },
+      {
         "source": "Franja Morada",
         "text": "Los profes son unos capos, explican bastante bien en especial Salpeter. Toman un solo tp en la segunda parte de la cursada y los parciales con mc a través de un forms. El mismo es presencial y toman lista. || Vienen a dar clases distintos profesores, entre ellos Pablo, todos explican de 10 y se manejan muy riguroso con el cronograma, toma dos parciales choice por forms de manera presencial y toman lo que dan clase. || Excelente cursada, muy bien explicadas las clases, muy recomendable. Toman asistencia. El parcial fue múltiple choice por google forms. Toma tps. SEGUNDO CUATRIMESTRE ABOGACÍA 2026"
       }
@@ -9508,7 +9512,8 @@
     "sources": [
       "Franja Morada",
       "Recomellas",
-      "Nexo"
+      "Nexo",
+      "La Cámpora"
     ],
     "is_pro_student": true
   },
@@ -23104,12 +23109,17 @@
       {
         "source": "Franja Morada",
         "text": "La cursada es super amena, las profes explican y despejan todas las dudas en clase, y se hace hincapié en que temas entran en el parcial. Evaluaron de manera oral y solamente pregunta por los temas dados en clases. Dieron 3 trabajos prácticos TERCER BIMESTRE ABOGACÍA 2026"
+      },
+      {
+        "source": "La Cámpora",
+        "text": "Toman lista siempre, es virtual se cursa los lunes y jueves de 20 a 21.30hs. El examen final es coloquio, hay un tp en la cursada, a los docentes les gusta que los alumnos participen en clase las clases son con cámara prendida. En el final aprueba la mayoría, se rinde presencial, cátedra recordable."
       }
     ],
     "sources": [
       "Franja Morada",
       "Nexo",
-      "Recomellas"
+      "Recomellas",
+      "La Cámpora"
     ],
     "is_pro_student": false
   },
